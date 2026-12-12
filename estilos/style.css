@@ -130,14 +130,13 @@ article h2 {
 #skill-container {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 10px;
 }
 
 #skill-container .info {
   display: flex;
-  flex-flow: row nowrap;
   justify-content: space-between;
   align-items: center;
+  margin: 5px;
 }
 
 #skill-container .nome {
@@ -161,10 +160,4 @@ article h2 {
   height: 100%;
   background-color: var(--destaque-inverso);
   border-radius: 4px;
-}
-
-@media  screen and (min-width: 768px) {
-  #skill-container {
-    grid-template-columns: 1fr 1fr;
-  }
 }
