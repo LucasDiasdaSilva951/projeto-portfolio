@@ -35,8 +35,8 @@ body.escuro {
   --fundo-principal: #222222;
   --texto: #e0e0e0;
   --texto-inverso: #333333;
-  --destaque: #d84316;
-  --destaque-inverso: #cea598;
+  --destaque: rgb(255, 60, 0);
+  --destaque-inverso: #a73917;
   --fundo-card: #444444;
 }
 
